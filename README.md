@@ -1,6 +1,6 @@
 # HorizonApp
 
-GTNH 服务器的 Android 手机端助手，通过 Horizon 服务端模组连接游戏。
+GTNH 服务器的 Android 手机端助手，通过后端模组 HorizonMobile 连接游戏。
 
 ## 功能
 
@@ -11,7 +11,7 @@ GTNH 服务器的 Android 手机端助手，通过 Horizon 服务端模组连接
 
 ## 安装与连接
 
-1. 在服务器安装并配置 Horizon 服务端模组。
+1. 在服务器安装并配置 HorizonMobile 后端模组。
 2. 在游戏中放置 AE 监控器并取得访问密码。
 3. 安装 HorizonApp，填写服务器地址、代理命令桥或图标源等连接信息。
 4. 仅使用聊天时可进入游客聊天；绑定后可使用完整监控功能。
